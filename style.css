@@ -1,0 +1,143 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* 1. Navbar */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #222;
+  padding: 15px;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: rgb(102, 87, 0);
+  text-decoration: none;
+}
+
+/* 2. Home Section */
+#home {
+  background-image: linear-gradient(
+      rgba(219, 209, 209, 0.575),
+      rgba(3, 3, 3, 0.753)
+    ),
+    url(./dolphin-surf-pc.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#home img {
+  width: 20%;
+}
+
+/* 3. Service Section */
+#service {
+  padding: 50px 20px;
+  color: white;
+  font-weight: bold;
+  font-size: 2rem;
+  background: linear-gradient(rgba(0, 0, 0, 0.575), rgba(158, 153, 153, 0.753));
+  text-align: center;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.service-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.box {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  flex: 1 1 250px; /* grow, shrink, base width */
+  max-width: 300px;
+  padding: 20px;
+  text-align: center;
+}
+
+.box img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.box h3 {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.box p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.image-container {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 430px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* #Imortant! Adjusts All Sections */
+section {
+  height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+/* 4. About Section */
+#about {
+  background: linear-gradient(rgba(158, 153, 153, 0.753), rgba(0, 0, 0, 0.575));
+}
+
+/* 5. Contact Section */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
+}
+
+#contact {
+  background: linear-gradient(rgba(0, 0, 0, 0.575), rgba(158, 153, 153, 0.753));
+}
+
+.contact__container {
+  margin-top: 5rem;
+}
+
+.contact___container h3 {
+  color: rgb(83, 78, 78);
+}
+
+.red-text {
+  color: rgb(139, 7, 7);
+}
